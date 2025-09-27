@@ -1,0 +1,77 @@
+body{
+    background-color: rgb(239, 213, 213);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header{
+    text-align: center;
+}
+.avatar{
+    width: 300px;
+    height: 300px;
+}
+.header-title {
+    font-size: 28px;
+}
+.header-subtitle {
+    color: #db301a;
+    font-size: 19px;
+}
+main{
+    border: 1px solid darkgrey;
+    text-align: center;
+}
+.Skils ol{
+    list-style: none;
+
+
+}
+.siporator {
+    width: 50%;
+    height: 3px;
+    background-color: #db301a;
+
+}
+.video {
+    width: 800px;
+    height: 490px;
+    border: none;
+}
+.ed-table { 
+    border-collapse: collapse;
+    width: 100%;
+}
+.ed-table th, 
+.ed-table td {
+    padding: 10px;
+    border: 1px solid black;
+}
+.quote {
+    font-size: 32px;
+}
+.form {
+    width: 600px;
+    margin:  0 auto;
+
+}
+.form input{
+    width: 100%;
+}
+.form_control {
+    width: 100%;
+}
+.control--text {
+    width: 70%;
+
+}
+footer{
+    height: 100px;
+    text-align: center;
+    background-color: rgba(207, 205, 205, 0.642);
+
+}
+.contks__link {
+    text-decoration: none;
+    color: black
+}
+    
+
